@@ -91,7 +91,7 @@ Atuo na área de Engenharia de Dados aplicada à IA, com experiência prática e
     <img
         height="180"
         alt="Estatísticas do GitHub"
-        src="https://github-readme-stats.vercel.app/api?username=carrijogabriel&show_icons=true&theme=tokyonight&locale=pt-br&include_all_commits=true&hide_rank=true"
+        src="https://github-readme-stats.vercel.app/api?username=carrijogabriel&show_icons=true&theme=tokyonight&locale=pt-br&hide_rank=true"
     />
     <img
         height="180"
